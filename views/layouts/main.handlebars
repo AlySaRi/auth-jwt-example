@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}} - JWT Auth</title>
+    <!-- Simple CSS -->
+    <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/"><strong>JWT Auth</strong></a>
+            <ul>
+                <li><a href="/auth/register">Registro</a></li>
+                <li><a href="/auth/login">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        {{#if message}}
+            <p><mark>{{message}}</mark></p>
+        {{/if}}
+        {{#if error}}
+            <p><mark style="background-color: #ff6b6b;">{{error}}</mark></p>
+        {{/if}}
+        
+        {{{body}}}
+    </main>
+</body>
+</html>
